@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+src/pycards/__init__.py
+src/pycards/cards.py
+src/pycards/deck.py
+src/pycards/display.py
+src/pycards/main.py
+src/pycards/scoring.py
+src/pycards.egg-info/PKG-INFO
+src/pycards.egg-info/SOURCES.txt
+src/pycards.egg-info/dependency_links.txt
+src/pycards.egg-info/top_level.txt
+src/pycards/games/__init__.py
+src/pycards/games/solitaire.py
