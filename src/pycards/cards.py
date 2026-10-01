@@ -5,7 +5,7 @@ from enum import Enum, IntEnum
 from dataclasses import dataclass, field
 
 
-class Colors(tuple, Enum):
+class Colors(tuple[int], Enum):
     """
     Common card decks have two colors, Red and Black.
     Represented as RGB tuples.

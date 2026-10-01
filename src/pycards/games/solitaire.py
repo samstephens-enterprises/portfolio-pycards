@@ -1,8 +1,8 @@
 # The game of Solitaire
 
-from src.pycards.cards import Card, Suits, Ranks
-from src.pycards.deck import Deck, Stack
-from src.pycards.display import DisplayManager
+from pycards.cards import Card, Suits, Ranks
+from pycards.deck import Deck, Stack
+from pycards.display import DisplayManager
 
 
 def is_move_valid(moving_card: Card, source_pile: Stack, target_pile: Stack, destination_type: str) -> tuple[bool, str]:
